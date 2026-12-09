@@ -8,3 +8,15 @@ node_modules/
 OrbitLink_App/orbitlink_app
 OrbitLink_Integrated/orbitlink_integrated
 _to_delete/
+# local AI tool config
+CLAUDE.md
+AGENTS.md
+GEMINI.md
+.claude/
+.cursor/
+.codex/
+.gemini/
+.superpowers/
+.cursorrules
+.windsurfrules
+copilot-instructions.md
