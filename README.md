@@ -191,3 +191,11 @@ make                      # Linux: make CC=gcc
 echo $?                   # 0 = all checks passed
 ```
 Each folder has a Korean README with details.
+
+## Credits
+
+This repository is Choo Gyeong-yeon's (Cho) part of Team Quarter Killer's OS PBL project: the message queue and priority module (Queue & Priority). The other parts were written by teammates: Sushant (Sender, Receiver, XOR, Logger), Wonseok (integration) and Emu and Ramita (team leader and presentation). The full team code is in https://github.com/ruddus11/quarter-killer.
+
+## 참여와 역할
+
+이 저장소는 쿼터킬러 팀 OS PBL 프로젝트에서 추경연(Cho)이 맡은 메시지 큐·우선순위(Queue & Priority) 모듈입니다. Sender, Receiver, XOR, Logger는 Sushant, 통합은 Wonseok, 팀장과 발표 준비는 Emu와 Ramita가 맡았습니다. 팀 전체 코드는 https://github.com/ruddus11/quarter-killer 에 있습니다.
